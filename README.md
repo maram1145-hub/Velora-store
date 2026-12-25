@@ -26,4 +26,5 @@ for discovering fashion products and accessories.
 3. Explore Velora!
 
 ## Author
-Your Name
+Maram
+
